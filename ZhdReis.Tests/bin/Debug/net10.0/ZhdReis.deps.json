@@ -1,0 +1,1039 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ZhdReis/1.0.0": {
+        "dependencies": {
+          "Avalonia": "11.3.24",
+          "Avalonia.Desktop": "11.3.24",
+          "Avalonia.Diagnostics": "11.3.24",
+          "Avalonia.Fonts.Inter": "11.3.24",
+          "Avalonia.Themes.Fluent": "11.3.24",
+          "CommunityToolkit.Mvvm": "8.4.0",
+          "Mapsui.Avalonia": "5.3.0",
+          "Microsoft.Extensions.DependencyInjection": "10.0.0"
+        },
+        "runtime": {
+          "ZhdReis.dll": {}
+        }
+      },
+      "Avalonia/11.3.24": {
+        "dependencies": {
+          "Avalonia.Remote.Protocol": "11.3.24",
+          "MicroCom.Runtime": "0.11.0"
+        },
+        "runtime": {
+          "lib/net8.0/Avalonia.Base.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          },
+          "lib/net8.0/Avalonia.Controls.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          },
+          "lib/net8.0/Avalonia.DesignerSupport.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          },
+          "lib/net8.0/Avalonia.Dialogs.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          },
+          "lib/net8.0/Avalonia.Markup.Xaml.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          },
+          "lib/net8.0/Avalonia.Markup.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          },
+          "lib/net8.0/Avalonia.Metal.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          },
+          "lib/net8.0/Avalonia.MicroCom.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          },
+          "lib/net8.0/Avalonia.OpenGL.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          },
+          "lib/net8.0/Avalonia.Vulkan.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          },
+          "lib/net8.0/Avalonia.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          }
+        }
+      },
+      "Avalonia.Angle.Windows.Natives/2.1.25547.20250602": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/av_libglesv2.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/av_libglesv2.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/av_libglesv2.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Avalonia.Controls.ColorPicker/11.3.24": {
+        "dependencies": {
+          "Avalonia": "11.3.24",
+          "Avalonia.Remote.Protocol": "11.3.24"
+        },
+        "runtime": {
+          "lib/net8.0/Avalonia.Controls.ColorPicker.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          }
+        }
+      },
+      "Avalonia.Desktop/11.3.24": {
+        "dependencies": {
+          "Avalonia": "11.3.24",
+          "Avalonia.Native": "11.3.24",
+          "Avalonia.Skia": "11.3.24",
+          "Avalonia.Win32": "11.3.24",
+          "Avalonia.X11": "11.3.24"
+        },
+        "runtime": {
+          "lib/net8.0/Avalonia.Desktop.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          }
+        }
+      },
+      "Avalonia.Diagnostics/11.3.24": {
+        "dependencies": {
+          "Avalonia": "11.3.24",
+          "Avalonia.Controls.ColorPicker": "11.3.24",
+          "Avalonia.Themes.Simple": "11.3.24"
+        },
+        "runtime": {
+          "lib/net8.0/Avalonia.Diagnostics.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          }
+        }
+      },
+      "Avalonia.Fonts.Inter/11.3.24": {
+        "dependencies": {
+          "Avalonia": "11.3.24"
+        },
+        "runtime": {
+          "lib/net8.0/Avalonia.Fonts.Inter.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          }
+        }
+      },
+      "Avalonia.FreeDesktop/11.3.24": {
+        "dependencies": {
+          "Avalonia": "11.3.24",
+          "Tmds.DBus.Protocol": "0.21.3"
+        },
+        "runtime": {
+          "lib/net8.0/Avalonia.FreeDesktop.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          }
+        }
+      },
+      "Avalonia.Native/11.3.24": {
+        "dependencies": {
+          "Avalonia": "11.3.24"
+        },
+        "runtime": {
+          "lib/net8.0/Avalonia.Native.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/osx/native/libAvaloniaNative.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Avalonia.Remote.Protocol/11.3.24": {
+        "runtime": {
+          "lib/net8.0/Avalonia.Remote.Protocol.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          }
+        }
+      },
+      "Avalonia.Skia/11.3.24": {
+        "dependencies": {
+          "Avalonia": "11.3.24",
+          "HarfBuzzSharp": "8.3.1.5",
+          "HarfBuzzSharp.NativeAssets.Linux": "8.3.1.1",
+          "SkiaSharp": "3.119.4",
+          "SkiaSharp.NativeAssets.Linux": "3.119.4"
+        },
+        "runtime": {
+          "lib/net8.0/Avalonia.Skia.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          }
+        }
+      },
+      "Avalonia.Themes.Fluent/11.3.24": {
+        "dependencies": {
+          "Avalonia": "11.3.24"
+        },
+        "runtime": {
+          "lib/net8.0/Avalonia.Themes.Fluent.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          }
+        }
+      },
+      "Avalonia.Themes.Simple/11.3.24": {
+        "dependencies": {
+          "Avalonia": "11.3.24"
+        },
+        "runtime": {
+          "lib/net8.0/Avalonia.Themes.Simple.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          }
+        }
+      },
+      "Avalonia.Win32/11.3.24": {
+        "dependencies": {
+          "Avalonia": "11.3.24",
+          "Avalonia.Angle.Windows.Natives": "2.1.25547.20250602"
+        },
+        "runtime": {
+          "lib/net8.0/Avalonia.Win32.Automation.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          },
+          "lib/net8.0/Avalonia.Win32.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          }
+        }
+      },
+      "Avalonia.X11/11.3.24": {
+        "dependencies": {
+          "Avalonia": "11.3.24",
+          "Avalonia.FreeDesktop": "11.3.24",
+          "Avalonia.Skia": "11.3.24"
+        },
+        "runtime": {
+          "lib/net8.0/Avalonia.X11.dll": {
+            "assemblyVersion": "11.3.24.0",
+            "fileVersion": "11.3.24.0"
+          }
+        }
+      },
+      "BruTile/6.0.0": {
+        "runtime": {
+          "lib/net9.0/BruTile.XmlSerializers.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.0.0"
+          },
+          "lib/net9.0/BruTile.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.0.0"
+          }
+        }
+      },
+      "CommunityToolkit.Mvvm/8.4.0": {
+        "runtime": {
+          "lib/net8.0/CommunityToolkit.Mvvm.dll": {
+            "assemblyVersion": "8.4.0.0",
+            "fileVersion": "8.4.0.1"
+          }
+        }
+      },
+      "ExCSS/4.3.1": {
+        "runtime": {
+          "lib/net8.0/ExCSS.dll": {
+            "assemblyVersion": "4.3.1.0",
+            "fileVersion": "4.3.1.0"
+          }
+        }
+      },
+      "HarfBuzzSharp/8.3.1.5": {
+        "dependencies": {
+          "HarfBuzzSharp.NativeAssets.Win32": "8.3.1.5",
+          "HarfBuzzSharp.NativeAssets.macOS": "8.3.1.5"
+        },
+        "runtime": {
+          "lib/net10.0/HarfBuzzSharp.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "8.3.1.5"
+          }
+        }
+      },
+      "HarfBuzzSharp.NativeAssets.Linux/8.3.1.1": {
+        "runtimeTargets": {
+          "runtimes/linux-arm/native/libHarfBuzzSharp.so": {
+            "rid": "linux-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-arm64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-loongarch64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-loongarch64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-arm/native/libHarfBuzzSharp.so": {
+            "rid": "linux-musl-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-arm64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-musl-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-loongarch64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-musl-loongarch64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-riscv64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-musl-riscv64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-x64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-musl-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-riscv64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-riscv64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x86/native/libHarfBuzzSharp.so": {
+            "rid": "linux-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "HarfBuzzSharp.NativeAssets.macOS/8.3.1.5": {
+        "runtimeTargets": {
+          "runtimes/osx/native/libHarfBuzzSharp.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "HarfBuzzSharp.NativeAssets.Win32/8.3.1.5": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/libHarfBuzzSharp.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/libHarfBuzzSharp.pdb": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libHarfBuzzSharp.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libHarfBuzzSharp.pdb": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libHarfBuzzSharp.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libHarfBuzzSharp.pdb": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Mapsui/5.3.0": {
+        "runtime": {
+          "lib/net9.0/Mapsui.dll": {
+            "assemblyVersion": "5.3.0.0",
+            "fileVersion": "5.3.0.0"
+          }
+        }
+      },
+      "Mapsui.Avalonia/5.3.0": {
+        "dependencies": {
+          "Avalonia": "11.3.24",
+          "Avalonia.Skia": "11.3.24",
+          "BruTile": "6.0.0",
+          "HarfBuzzSharp": "8.3.1.5",
+          "Mapsui": "5.3.0",
+          "Mapsui.Rendering.Skia": "5.3.0",
+          "Mapsui.Tiling": "5.3.0",
+          "NetTopologySuite": "2.6.0",
+          "NetTopologySuite.IO.GeoJSON4STJ": "4.0.0",
+          "SkiaSharp": "3.119.4",
+          "SkiaSharp.HarfBuzz": "3.119.4",
+          "SkiaSharp.NativeAssets.Linux": "3.119.4",
+          "Svg.Skia": "3.2.1",
+          "Topten.RichTextKit": "0.4.167"
+        },
+        "runtime": {
+          "lib/net9.0/Mapsui.UI.Avalonia.dll": {
+            "assemblyVersion": "5.3.0.0",
+            "fileVersion": "5.3.0.0"
+          }
+        }
+      },
+      "Mapsui.Nts/5.3.0": {
+        "dependencies": {
+          "Mapsui": "5.3.0",
+          "NetTopologySuite": "2.6.0",
+          "NetTopologySuite.IO.GeoJSON4STJ": "4.0.0"
+        },
+        "runtime": {
+          "lib/net9.0/Mapsui.Nts.dll": {
+            "assemblyVersion": "5.3.0.0",
+            "fileVersion": "5.3.0.0"
+          }
+        }
+      },
+      "Mapsui.Rendering.Skia/5.3.0": {
+        "dependencies": {
+          "HarfBuzzSharp": "8.3.1.5",
+          "Mapsui": "5.3.0",
+          "Mapsui.Nts": "5.3.0",
+          "NetTopologySuite": "2.6.0",
+          "NetTopologySuite.IO.GeoJSON4STJ": "4.0.0",
+          "SkiaSharp": "3.119.4",
+          "SkiaSharp.HarfBuzz": "3.119.4",
+          "SkiaSharp.NativeAssets.Linux": "3.119.4",
+          "Svg.Skia": "3.2.1",
+          "Topten.RichTextKit": "0.4.167"
+        },
+        "runtime": {
+          "lib/net9.0/Mapsui.Rendering.Skia.dll": {
+            "assemblyVersion": "5.3.0.0",
+            "fileVersion": "5.3.0.0"
+          }
+        }
+      },
+      "Mapsui.Tiling/5.3.0": {
+        "dependencies": {
+          "BruTile": "6.0.0",
+          "Mapsui": "5.3.0"
+        },
+        "runtime": {
+          "lib/net9.0/Mapsui.Tiling.dll": {
+            "assemblyVersion": "5.3.0.0",
+            "fileVersion": "5.3.0.0"
+          }
+        }
+      },
+      "MicroCom.Runtime/0.11.0": {
+        "runtime": {
+          "lib/net5.0/MicroCom.Runtime.dll": {
+            "assemblyVersion": "0.11.0.0",
+            "fileVersion": "0.11.0.0"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/10.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.52411"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.0": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.52411"
+          }
+        }
+      },
+      "NetTopologySuite/2.6.0": {
+        "runtime": {
+          "lib/netstandard2.1/NetTopologySuite.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "NetTopologySuite.Features/2.1.0": {
+        "dependencies": {
+          "NetTopologySuite": "2.6.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/NetTopologySuite.Features.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "NetTopologySuite.IO.GeoJSON4STJ/4.0.0": {
+        "dependencies": {
+          "NetTopologySuite": "2.6.0",
+          "NetTopologySuite.Features": "2.1.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/NetTopologySuite.IO.GeoJSON4STJ.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "ShimSkiaSharp/3.2.1": {
+        "runtime": {
+          "lib/net8.0/ShimSkiaSharp.dll": {
+            "assemblyVersion": "3.2.1.0",
+            "fileVersion": "3.2.1.0"
+          }
+        }
+      },
+      "SkiaSharp/3.119.4": {
+        "dependencies": {
+          "SkiaSharp.NativeAssets.Win32": "3.119.4",
+          "SkiaSharp.NativeAssets.macOS": "3.119.4"
+        },
+        "runtime": {
+          "lib/net10.0/SkiaSharp.dll": {
+            "assemblyVersion": "3.119.0.0",
+            "fileVersion": "3.119.4.0"
+          }
+        }
+      },
+      "SkiaSharp.HarfBuzz/3.119.4": {
+        "dependencies": {
+          "HarfBuzzSharp": "8.3.1.5",
+          "SkiaSharp": "3.119.4"
+        },
+        "runtime": {
+          "lib/net10.0/SkiaSharp.HarfBuzz.dll": {
+            "assemblyVersion": "3.119.0.0",
+            "fileVersion": "3.119.4.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.Linux/3.119.4": {
+        "runtimeTargets": {
+          "runtimes/linux-arm/native/libSkiaSharp.so": {
+            "rid": "linux-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-arm64/native/libSkiaSharp.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-bionic-arm64/native/libSkiaSharp.so": {
+            "rid": "linux-bionic-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-bionic-x64/native/libSkiaSharp.so": {
+            "rid": "linux-bionic-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-loongarch64/native/libSkiaSharp.so": {
+            "rid": "linux-loongarch64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-arm/native/libSkiaSharp.so": {
+            "rid": "linux-musl-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-arm64/native/libSkiaSharp.so": {
+            "rid": "linux-musl-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-loongarch64/native/libSkiaSharp.so": {
+            "rid": "linux-musl-loongarch64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-riscv64/native/libSkiaSharp.so": {
+            "rid": "linux-musl-riscv64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-x64/native/libSkiaSharp.so": {
+            "rid": "linux-musl-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-riscv64/native/libSkiaSharp.so": {
+            "rid": "linux-riscv64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x64/native/libSkiaSharp.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x86/native/libSkiaSharp.so": {
+            "rid": "linux-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.macOS/3.119.4": {
+        "runtimeTargets": {
+          "runtimes/osx/native/libSkiaSharp.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.Win32/3.119.4": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/libSkiaSharp.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/libSkiaSharp.pdb": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libSkiaSharp.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libSkiaSharp.pdb": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libSkiaSharp.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libSkiaSharp.pdb": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Svg.Custom/3.2.1": {
+        "dependencies": {
+          "ExCSS": "4.3.1"
+        },
+        "runtime": {
+          "lib/net8.0/Svg.Custom.dll": {
+            "assemblyVersion": "3.2.1.0",
+            "fileVersion": "3.2.1.0"
+          }
+        }
+      },
+      "Svg.Model/3.2.1": {
+        "dependencies": {
+          "ShimSkiaSharp": "3.2.1",
+          "Svg.Custom": "3.2.1"
+        },
+        "runtime": {
+          "lib/net8.0/Svg.Model.dll": {
+            "assemblyVersion": "3.2.1.0",
+            "fileVersion": "3.2.1.0"
+          }
+        }
+      },
+      "Svg.Skia/3.2.1": {
+        "dependencies": {
+          "SkiaSharp": "3.119.4",
+          "Svg.Custom": "3.2.1",
+          "Svg.Model": "3.2.1"
+        },
+        "runtime": {
+          "lib/net8.0/Svg.Skia.dll": {
+            "assemblyVersion": "3.2.1.0",
+            "fileVersion": "3.2.1.0"
+          }
+        }
+      },
+      "Tmds.DBus.Protocol/0.21.3": {
+        "runtime": {
+          "lib/net8.0/Tmds.DBus.Protocol.dll": {
+            "assemblyVersion": "0.21.3.0",
+            "fileVersion": "0.21.3.0"
+          }
+        }
+      },
+      "Topten.RichTextKit/0.4.167": {
+        "dependencies": {
+          "HarfBuzzSharp.NativeAssets.Linux": "8.3.1.1",
+          "SkiaSharp": "3.119.4",
+          "SkiaSharp.HarfBuzz": "3.119.4",
+          "SkiaSharp.NativeAssets.Linux": "3.119.4"
+        },
+        "runtime": {
+          "lib/net5.0/Topten.RichTextKit.dll": {
+            "assemblyVersion": "0.4.167.0",
+            "fileVersion": "0.4.167.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ZhdReis/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Avalonia/11.3.24": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-boKW5DTnRG8DYPnLdFrV45GKo75cV0TFPbNGxAuqN1duvdoxkXQdkpiZ1M4HuzJbo64j8l8YShlfbivjK1tF7A==",
+      "path": "avalonia/11.3.24",
+      "hashPath": "avalonia.11.3.24.nupkg.sha512"
+    },
+    "Avalonia.Angle.Windows.Natives/2.1.25547.20250602": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZL0VLc4s9rvNNFt19Pxm5UNAkmKNylugAwJPX9ulXZ6JWs/l6XZihPWWTyezaoNOVyEPU8YbURtW7XMAtqXH5A==",
+      "path": "avalonia.angle.windows.natives/2.1.25547.20250602",
+      "hashPath": "avalonia.angle.windows.natives.2.1.25547.20250602.nupkg.sha512"
+    },
+    "Avalonia.Controls.ColorPicker/11.3.24": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tOt1QAWgL6y8S8+/4lf62TYa3/P7bM8QzMIWjh7Q+fpQaOsUUxJc2Osbz7rlfIDsVuiI3iSvK+Vq++bTb5BzVA==",
+      "path": "avalonia.controls.colorpicker/11.3.24",
+      "hashPath": "avalonia.controls.colorpicker.11.3.24.nupkg.sha512"
+    },
+    "Avalonia.Desktop/11.3.24": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JYrHdEcG4kiuT38c4dT4TiFeZ/UggJGD5n+iQXMLn9eLY3ioCuT0Okv8FOYvK94HizcZ999BGcbsSDTiu7E2Ng==",
+      "path": "avalonia.desktop/11.3.24",
+      "hashPath": "avalonia.desktop.11.3.24.nupkg.sha512"
+    },
+    "Avalonia.Diagnostics/11.3.24": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dhtqDCfSG6NZXg16VX1PIhdmvRQF05t6dZY35oNEvhPzHQfzPBnOoQncVjIhN2SeFTACBjcJuGaVZgQwOBE7Nw==",
+      "path": "avalonia.diagnostics/11.3.24",
+      "hashPath": "avalonia.diagnostics.11.3.24.nupkg.sha512"
+    },
+    "Avalonia.Fonts.Inter/11.3.24": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ELi0NR+ElYmxT8/3/GcTTxDj+8gpDEfehs6g5L1IPZWz3YSl+oXWhTYQu29PV7OBG43vcD3HvlUKRbHwjacFBw==",
+      "path": "avalonia.fonts.inter/11.3.24",
+      "hashPath": "avalonia.fonts.inter.11.3.24.nupkg.sha512"
+    },
+    "Avalonia.FreeDesktop/11.3.24": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-O03J7Hb/RBZaLmJlteB9KOfYYeIV3oKEOJSzNKn4M5QPvGoeCv13GG7c8JzNU5Jj14SLg/ihY8G7dQ8I4qN2Tg==",
+      "path": "avalonia.freedesktop/11.3.24",
+      "hashPath": "avalonia.freedesktop.11.3.24.nupkg.sha512"
+    },
+    "Avalonia.Native/11.3.24": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qZDaiHhNkorN++auWFsPMPJS8PSzbEpywx0F6ssy63f1BZ0VQiZqL91lbSSZFeujFHhsBWogOqDB+ONPA4dQTQ==",
+      "path": "avalonia.native/11.3.24",
+      "hashPath": "avalonia.native.11.3.24.nupkg.sha512"
+    },
+    "Avalonia.Remote.Protocol/11.3.24": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jN3P8fskcH+UJaun35Zt/ac5RJJEAaC9bfHHzlSOw2PybqkyKyLtb1bdEH5eKwq+gG3AsIZ72OlwuymNTtll1w==",
+      "path": "avalonia.remote.protocol/11.3.24",
+      "hashPath": "avalonia.remote.protocol.11.3.24.nupkg.sha512"
+    },
+    "Avalonia.Skia/11.3.24": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4C5FuxCXpCkNApkfvJfnNcC1/7cuAT9q5RQS/7kA8lFxGMGN+qAW29yM9sRjzYpj/2SJA92S7+vQsD9DM2drkg==",
+      "path": "avalonia.skia/11.3.24",
+      "hashPath": "avalonia.skia.11.3.24.nupkg.sha512"
+    },
+    "Avalonia.Themes.Fluent/11.3.24": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-F+ASwEBY+DicfslPsb0jDNa4zHR3giDyj7XgZu15SQWMNOq8diL06FzZaplIOxQdyIEQMfMTZKEELwQaf4S87g==",
+      "path": "avalonia.themes.fluent/11.3.24",
+      "hashPath": "avalonia.themes.fluent.11.3.24.nupkg.sha512"
+    },
+    "Avalonia.Themes.Simple/11.3.24": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zvMsutZQTi2jRNCLlzR/uRUNgZW7gtOsbTb0LQxcriFCcc6qmemW4BjPooCsIpOPF1iTJ6OxNzZWNqW8p3H8bw==",
+      "path": "avalonia.themes.simple/11.3.24",
+      "hashPath": "avalonia.themes.simple.11.3.24.nupkg.sha512"
+    },
+    "Avalonia.Win32/11.3.24": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Jx4Dw9y3UUnW2hexJxlkCMZbCRGoqdELEi3eDx/oydt8bePWgVyd5ZZNu3FTerbVA/vzZB8RvUK9pa9CnJRkNA==",
+      "path": "avalonia.win32/11.3.24",
+      "hashPath": "avalonia.win32.11.3.24.nupkg.sha512"
+    },
+    "Avalonia.X11/11.3.24": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9DSWl6u0g+iMxwi1v5+F0qaxagke0RMm4MKuPBKX2l7Ub8yXbUQU2aXPyXQlXBZb/p6hXeaWmrxI/iWhf2G43g==",
+      "path": "avalonia.x11/11.3.24",
+      "hashPath": "avalonia.x11.11.3.24.nupkg.sha512"
+    },
+    "BruTile/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AwDEphrbCWm+7gywShqyDPXB8Bc//kRJ4z49BLgIihnWkubHRbZGy+RGgq/+MYm1fkReiVZXDfcF9pgvQScb3Q==",
+      "path": "brutile/6.0.0",
+      "hashPath": "brutile.6.0.0.nupkg.sha512"
+    },
+    "CommunityToolkit.Mvvm/8.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tqVU8yc/ADO9oiTRyTnwhFN68hCwvkliMierptWOudIAvWY1mWCh5VFh+guwHJmpMwfg0J0rY+yyd5Oy7ty9Uw==",
+      "path": "communitytoolkit.mvvm/8.4.0",
+      "hashPath": "communitytoolkit.mvvm.8.4.0.nupkg.sha512"
+    },
+    "ExCSS/4.3.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-A8UtcghHQlWxPJhJF5bsfEYO7068JHGTuJ7tzyyMjd5fE/N/xY1cVOUhzuLLFwMOCJVnM4mqSQc93W9fGfZ1kA==",
+      "path": "excss/4.3.1",
+      "hashPath": "excss.4.3.1.nupkg.sha512"
+    },
+    "HarfBuzzSharp/8.3.1.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-K0+U7592Ne10BCuHZrZYIbaYUQy20CsYM9A3+Xjz3UpLPjs6nosbQtDYp2PueWJ7AQ5/htbyO8WqnUe+uf8AAQ==",
+      "path": "harfbuzzsharp/8.3.1.5",
+      "hashPath": "harfbuzzsharp.8.3.1.5.nupkg.sha512"
+    },
+    "HarfBuzzSharp.NativeAssets.Linux/8.3.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3EZ1mpIiKWRLL5hUYA82ZHteeDIVaEA/Z0rA/wU6tjx6crcAkJnBPwDXZugBSfo8+J3EznvRJf49uMsqYfKrHg==",
+      "path": "harfbuzzsharp.nativeassets.linux/8.3.1.1",
+      "hashPath": "harfbuzzsharp.nativeassets.linux.8.3.1.1.nupkg.sha512"
+    },
+    "HarfBuzzSharp.NativeAssets.macOS/8.3.1.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-TWSbMOIBiGvCTnR2MUlmhnP92L7qwYmpDXSNOkYQUh6Iuc7W7Y3z/Q+X3N6scvbZbDmfbZjqbNUqDEz/JzpwBg==",
+      "path": "harfbuzzsharp.nativeassets.macos/8.3.1.5",
+      "hashPath": "harfbuzzsharp.nativeassets.macos.8.3.1.5.nupkg.sha512"
+    },
+    "HarfBuzzSharp.NativeAssets.Win32/8.3.1.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-p95FW4SwP50qD4cq6e2/P5DP7As6c6aQU5qHvsdCKorX5GFLHUMIx/zQgiLvB871xQrhdN24sZyMbCufnTHvsQ==",
+      "path": "harfbuzzsharp.nativeassets.win32/8.3.1.5",
+      "hashPath": "harfbuzzsharp.nativeassets.win32.8.3.1.5.nupkg.sha512"
+    },
+    "Mapsui/5.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pf0NH3sc2hSURnpR1p0dJ+ZLvHx+Z/JoEm474aMGvsNTCFtOyFBed9RU7hu8Yj43A4dsiJ14T+S5ZdLmSzP9xQ==",
+      "path": "mapsui/5.3.0",
+      "hashPath": "mapsui.5.3.0.nupkg.sha512"
+    },
+    "Mapsui.Avalonia/5.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eNWVYaPP23TjACKC/URibxVgtk6DPKExQZZC7bZco8kZift0ZHKkbu5+ppGSJeyxZj2n29CTNU41+ZSNjWJI4g==",
+      "path": "mapsui.avalonia/5.3.0",
+      "hashPath": "mapsui.avalonia.5.3.0.nupkg.sha512"
+    },
+    "Mapsui.Nts/5.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-TdpwqKHZbiozUHTBpDJ/HnDclVPhVtP4My+dP+04/QV3XVSZv1Xg/SAEMPMGkW2LziCkMcuPMRQWFME1bvjaRQ==",
+      "path": "mapsui.nts/5.3.0",
+      "hashPath": "mapsui.nts.5.3.0.nupkg.sha512"
+    },
+    "Mapsui.Rendering.Skia/5.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+JYjc0q+NVAdKQpk8RvnjTQNBYpr2p+Izk04rWx6R63CdXuLbQdos+UQhfQLwrxGAEYlw3ZmNOVC7ftd+uJDnw==",
+      "path": "mapsui.rendering.skia/5.3.0",
+      "hashPath": "mapsui.rendering.skia.5.3.0.nupkg.sha512"
+    },
+    "Mapsui.Tiling/5.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VamFitCdy6kuzbf1QsesLJFGsNfLDo977eC4EBWMzqc76sjiC+Irn6BaOt3P9007nA8fXie1liTRx3F1WsBN2g==",
+      "path": "mapsui.tiling/5.3.0",
+      "hashPath": "mapsui.tiling.5.3.0.nupkg.sha512"
+    },
+    "MicroCom.Runtime/0.11.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MEnrZ3UIiH40hjzMDsxrTyi8dtqB5ziv3iBeeU4bXsL/7NLSal9F1lZKpK+tfBRnUoDSdtcW3KufE4yhATOMCA==",
+      "path": "microcom.runtime/0.11.0",
+      "hashPath": "microcom.runtime.0.11.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/10.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-f0RBabswJq+gRu5a+hWIobrLWiUYPKMhCD9WO3sYBAdSy3FFH14LMvLVFZc2kPSCimBLxSuitUhsd6tb0TAY6A==",
+      "path": "microsoft.extensions.dependencyinjection/10.0.0",
+      "hashPath": "microsoft.extensions.dependencyinjection.10.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-L3AdmZ1WOK4XXT5YFPEwyt0ep6l8lGIPs7F5OOBZc77Zqeo01Of7XXICy47628sdVl0v/owxYJTe86DTgFwKCA==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.0",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512"
+    },
+    "NetTopologySuite/2.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1B1OTacTd4QtFyBeuIOcThwSSLUdRZU3bSFIwM8vk36XiZlBMi3K36u74e4OqwwHRHUuJC1PhbDx4hyI266X1Q==",
+      "path": "nettopologysuite/2.6.0",
+      "hashPath": "nettopologysuite.2.6.0.nupkg.sha512"
+    },
+    "NetTopologySuite.Features/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Iq+Ie9WZJj8Pyu3asHZ/UwZLim786QzWC0DmLEzFK2u3BeLHDK7iWfsYBLDb/RCBUql8VBmW6LMlsJ+LKUHduA==",
+      "path": "nettopologysuite.features/2.1.0",
+      "hashPath": "nettopologysuite.features.2.1.0.nupkg.sha512"
+    },
+    "NetTopologySuite.IO.GeoJSON4STJ/4.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Jdm9qBVDcHkrVn3fm3knw6pGu3Ggn31tGVRyIP1/5HSL+8EDPfUnEZF0+oVFBkOKR9tqu9aV2jmEX42Kq8F2Yw==",
+      "path": "nettopologysuite.io.geojson4stj/4.0.0",
+      "hashPath": "nettopologysuite.io.geojson4stj.4.0.0.nupkg.sha512"
+    },
+    "ShimSkiaSharp/3.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-WyMf+0aj5IJcHkG/t89WApGFg756oXB30ehu9kYu9hjdfS0snkXHoAiTJZqVlqyLOvzC6eA+nOQ2hI84g//5Pg==",
+      "path": "shimskiasharp/3.2.1",
+      "hashPath": "shimskiasharp.3.2.1.nupkg.sha512"
+    },
+    "SkiaSharp/3.119.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-53NOSUZ1Us+91Sm0uCkIivh/k7jOowRErZT2sIWwPFN9mLUvdxnE6rS4sWo4255+Rd2MWUSF+j0NMZHD6Cke+Q==",
+      "path": "skiasharp/3.119.4",
+      "hashPath": "skiasharp.3.119.4.nupkg.sha512"
+    },
+    "SkiaSharp.HarfBuzz/3.119.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YkN+X5fW9hXFlkoYaxDfYHuSE7SzIHlYMdWarmk03WOad1Rur8zJqGp1dkYp69FGpFxBVgnd/euiJnDPfr3WZQ==",
+      "path": "skiasharp.harfbuzz/3.119.4",
+      "hashPath": "skiasharp.harfbuzz.3.119.4.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.Linux/3.119.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-UAyVzbqNfZsZbKbzj68zXLyUyF/SbTKmzTfOO6qDu++dtIUMMTzPBe8oOuzU/DiewpfKoUUlOSsJmqWc6blxBw==",
+      "path": "skiasharp.nativeassets.linux/3.119.4",
+      "hashPath": "skiasharp.nativeassets.linux.3.119.4.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.macOS/3.119.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fgBOWEqbY012x7gMfJU4ezgz6dfhJb30Z6YdW35h85Zoe39+a8YNbAAwL29ihPfWoppg5AjvyKNzD1oCvlqWwA==",
+      "path": "skiasharp.nativeassets.macos/3.119.4",
+      "hashPath": "skiasharp.nativeassets.macos.3.119.4.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.Win32/3.119.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XOpbx/4CReO2wYsq2s6rbvdauc6dntG4Zv499sHGTJ87bwZaFXszFkwql3+FIZMc8kUPeaj3Mx2ezIJmo8a1Kg==",
+      "path": "skiasharp.nativeassets.win32/3.119.4",
+      "hashPath": "skiasharp.nativeassets.win32.3.119.4.nupkg.sha512"
+    },
+    "Svg.Custom/3.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Wu0+Il+SZfY5+AT25b2PMlSbBrzGIo/6vMMMdOK8jd25I9tdJJbxOFJNG87gFgo9UY9OmpIFzVobGOHzFdJYeQ==",
+      "path": "svg.custom/3.2.1",
+      "hashPath": "svg.custom.3.2.1.nupkg.sha512"
+    },
+    "Svg.Model/3.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-N4yWlvqv1XWZ+VvI29lT4HkEgtiP3rS/poMfWiVzz6Ao/3IjQCfmo2qrKphq77IqTdMYyh7wGDknMId7YrQY5Q==",
+      "path": "svg.model/3.2.1",
+      "hashPath": "svg.model.3.2.1.nupkg.sha512"
+    },
+    "Svg.Skia/3.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pRJtMOc2hTcnxSu7cx6lf806S+2VrQ0eqUpGMBUQQ/pIIvzrtn0+lUjdABTvjr5rsdQF9OxE+r9npq2+3c6T4A==",
+      "path": "svg.skia/3.2.1",
+      "hashPath": "svg.skia.3.2.1.nupkg.sha512"
+    },
+    "Tmds.DBus.Protocol/0.21.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hDwB8WsQoyALQKqIbwzS68UKdlnafDm4T/DkO/JrA/YIneP/rKv96SxYPVXeh3FP4i/SXfShrYftKLtciJAIlw==",
+      "path": "tmds.dbus.protocol/0.21.3",
+      "hashPath": "tmds.dbus.protocol.0.21.3.nupkg.sha512"
+    },
+    "Topten.RichTextKit/0.4.167": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fARM2vAZ4ZFAcNFqRLVrjQNjXzk/2yWWXTmTZ/aYUdXJE6ZT2616v3Ojux4cVcKPx2M930sY3plLKeWppGsJaA==",
+      "path": "topten.richtextkit/0.4.167",
+      "hashPath": "topten.richtextkit.0.4.167.nupkg.sha512"
+    }
+  }
+}

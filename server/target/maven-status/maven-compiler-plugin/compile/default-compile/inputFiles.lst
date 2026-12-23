@@ -1,0 +1,14 @@
+/home/eugene/Documents/course/end fixed/ZhdReis/server/src/main/java/ru/zhdreis/server/ServerApplication.java
+/home/eugene/Documents/course/end fixed/ZhdReis/server/src/main/java/ru/zhdreis/server/config/WebConfig.java
+/home/eugene/Documents/course/end fixed/ZhdReis/server/src/main/java/ru/zhdreis/server/controller/AuthController.java
+/home/eugene/Documents/course/end fixed/ZhdReis/server/src/main/java/ru/zhdreis/server/controller/AuthExceptionHandler.java
+/home/eugene/Documents/course/end fixed/ZhdReis/server/src/main/java/ru/zhdreis/server/controller/EntityController.java
+/home/eugene/Documents/course/end fixed/ZhdReis/server/src/main/java/ru/zhdreis/server/controller/GlobalExceptionHandler.java
+/home/eugene/Documents/course/end fixed/ZhdReis/server/src/main/java/ru/zhdreis/server/controller/SimulationController.java
+/home/eugene/Documents/course/end fixed/ZhdReis/server/src/main/java/ru/zhdreis/server/controller/UnauthorizedException.java
+/home/eugene/Documents/course/end fixed/ZhdReis/server/src/main/java/ru/zhdreis/server/repo/EntityRepository.java
+/home/eugene/Documents/course/end fixed/ZhdReis/server/src/main/java/ru/zhdreis/server/repo/NotFoundException.java
+/home/eugene/Documents/course/end fixed/ZhdReis/server/src/main/java/ru/zhdreis/server/repo/TableRegistry.java
+/home/eugene/Documents/course/end fixed/ZhdReis/server/src/main/java/ru/zhdreis/server/service/RailwaySimulationService.java
+/home/eugene/Documents/course/end fixed/ZhdReis/server/src/main/java/ru/zhdreis/server/service/SimulationConfig.java
+/home/eugene/Documents/course/end fixed/ZhdReis/server/src/main/java/ru/zhdreis/server/service/TrainPosition.java

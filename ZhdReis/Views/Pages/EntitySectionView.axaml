@@ -1,0 +1,77 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ZhdReis.Views.EntitySectionView">
+    <UserControl.Styles>
+        <Style Selector="Button.primary[IsEnabled=False]">
+            <Setter Property="Opacity" Value="0.55"/>
+        </Style>
+        <Style Selector="Button.danger[IsEnabled=False]">
+            <Setter Property="Opacity" Value="0.55"/>
+        </Style>
+    </UserControl.Styles>
+
+    <Grid RowDefinitions="Auto,*" Margin="20,16,20,20">
+
+        <!-- Заголовок раздела: название, пилюли таблиц, кнопки действий -->
+        <Grid Grid.Row="0" ColumnDefinitions="Auto,Auto,*,Auto,Auto">
+            <TextBlock Grid.Column="0" Classes="h1" Text="{Binding Title}"
+                       VerticalAlignment="Center"/>
+            <ListBox Grid.Column="1" Classes="pillSwitch" Margin="18,0,0,0"
+                     ItemsSource="{Binding Tables}" SelectedItem="{Binding SelectedTable}"
+                     IsVisible="{Binding HasTabs}" VerticalAlignment="Center">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding TableTitle}"/>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+            <Button Grid.Column="3" Classes="danger" Content="Удалить"
+                    Command="{Binding DeleteCommand}" IsVisible="{Binding DeleteVisible}"
+                    VerticalAlignment="Center" Margin="0,0,10,0"/>
+            <Button Grid.Column="4" Classes="primary"
+                    Content="{Binding AddButtonTitle}" Command="{Binding AddCommand}"
+                    IsVisible="{Binding !IsReadOnly}" VerticalAlignment="Center"/>
+        </Grid>
+
+        <!-- Карточка таблицы -->
+        <Border Grid.Row="1" Classes="card" Margin="0,16,0,0" ClipToBounds="True">
+            <Grid RowDefinitions="Auto,*">
+                <!-- Шапка таблицы строится кодом по колонкам -->
+                <Border x:Name="HeaderHost" Grid.Row="0" Background="White"
+                        BorderBrush="#E5E7EB" BorderThickness="0,0,0,1" MinHeight="40"/>
+
+                <ScrollViewer Grid.Row="1">
+                    <StackPanel x:Name="RowsHost" Margin="0,0,0,0"/>
+                </ScrollViewer>
+
+                <!-- Оверлей загрузки -->
+                <Border Grid.Row="0" Grid.RowSpan="2" Background="#E6FFFFFF" IsVisible="{Binding SelectedTable.IsLoading}">
+                    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="12">
+                        <ProgressBar IsIndeterminate="True" Width="220"/>
+                        <TextBlock Text="Загрузка данных…" FontSize="12" Foreground="#6B7280"
+                                   HorizontalAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Ошибка загрузки: сервер недоступен или вернул отказ -->
+                <StackPanel Grid.Row="0" Grid.RowSpan="2" IsVisible="{Binding SelectedTable.LoadError, Converter={StaticResource ToBool}}"
+                            HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="10">
+                    <TextBlock Text="Не удалось загрузить данные" FontSize="14" FontWeight="SemiBold"
+                               Foreground="#B91C1C" HorizontalAlignment="Center"/>
+                    <TextBlock Text="{Binding SelectedTable.LoadError}" FontSize="12" Foreground="#6B7280"
+                               HorizontalAlignment="Center" TextWrapping="Wrap" MaxWidth="420" TextAlignment="Center"/>
+                    <Button Classes="secondary" Content="Повторить" HorizontalAlignment="Center"
+                            Command="{Binding SelectedTable.ReloadCommand}" MinWidth="120"/>
+                </StackPanel>
+
+                <!-- Пустое состояние -->
+                <StackPanel Grid.Row="0" Grid.RowSpan="2" IsVisible="{Binding SelectedTable.NoRowsVisible}"
+                            HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="6">
+                    <TextBlock Text="Нет записей" FontSize="14" Foreground="#6B7280"/>
+                    <TextBlock Text="Добавьте первую запись или измените поисковый запрос"
+                               FontSize="11.5" Foreground="#9CA3AF"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

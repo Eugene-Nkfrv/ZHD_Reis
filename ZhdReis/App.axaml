@@ -1,0 +1,455 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ZhdReis.App"
+             xmlns:zh="clr-namespace:ZhdReis"
+             RequestedThemeVariant="Light">
+
+    <Application.DataTemplates>
+        <zh:ViewLocator/>
+    </Application.DataTemplates>
+
+    <Application.Resources>
+        <zh:ObjectToBoolConverter x:Key="ToBool"/>
+        <zh:BusyTextConverter x:Key="BusyText"/>
+
+        <!-- Палитра из макета -->
+        <SolidColorBrush x:Key="C.Border" Color="#E5E7EB"/>
+        <SolidColorBrush x:Key="C.PageBg" Color="#F1F5F9"/>
+        <SolidColorBrush x:Key="C.Sidebar" Color="#0A1E30"/>
+        <SolidColorBrush x:Key="C.SidebarHover" Color="#16324A"/>
+        <SolidColorBrush x:Key="C.SidebarActive" Color="#3E6B96"/>
+        <SolidColorBrush x:Key="C.SidebarText" Color="#E5EDF5"/>
+        <SolidColorBrush x:Key="C.Primary" Color="#1567C4"/>
+        <SolidColorBrush x:Key="C.PrimaryHover" Color="#1258AE"/>
+        <SolidColorBrush x:Key="C.PrimaryPressed" Color="#0F4D97"/>
+        <SolidColorBrush x:Key="C.TextPrimary" Color="#1F2937"/>
+        <SolidColorBrush x:Key="C.TextSecondary" Color="#6B7280"/>
+        <SolidColorBrush x:Key="C.TextFaint" Color="#9CA3AF"/>
+        <SolidColorBrush x:Key="C.Zebra" Color="#F9FAFB"/>
+        <SolidColorBrush x:Key="C.RowHover" Color="#E8F1FA"/>
+        <SolidColorBrush x:Key="C.RowSelected" Color="#DBEAFE"/>
+        <SolidColorBrush x:Key="C.Danger" Color="#DC2626"/>
+        <SolidColorBrush x:Key="C.DangerBg" Color="#FEE2E2"/>
+        <SolidColorBrush x:Key="C.BadgeGreenBg" Color="#DCFCE7"/>
+        <SolidColorBrush x:Key="C.BadgeGreenFg" Color="#15803D"/>
+        <SolidColorBrush x:Key="C.BadgeAmberBg" Color="#FEF3C7"/>
+        <SolidColorBrush x:Key="C.BadgeAmberFg" Color="#B45309"/>
+        <SolidColorBrush x:Key="C.BadgeRedBg" Color="#FEE2E2"/>
+        <SolidColorBrush x:Key="C.BadgeRedFg" Color="#B91C1C"/>
+        <SolidColorBrush x:Key="C.BadgeGrayBg" Color="#F3F4F6"/>
+        <SolidColorBrush x:Key="C.BadgeGrayFg" Color="#6B7280"/>
+        <SolidColorBrush x:Key="C.BadgeBlueBg" Color="#DBEAFE"/>
+        <SolidColorBrush x:Key="C.BadgeBlueFg" Color="#1D4ED8"/>
+        <SolidColorBrush x:Key="C.Trunk" Color="#1E5C8C"/>
+        <SolidColorBrush x:Key="C.Branch" Color="#B8C4D4"/>
+    </Application.Resources>
+
+    <Application.Styles>
+        <FluentTheme/>
+
+        <!-- ======== Базовая типографика ======== -->
+        <Style Selector="Window">
+            <Setter Property="FontFamily" Value="Inter, 'Noto Sans', 'Segoe UI', sans-serif"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Foreground" Value="{StaticResource C.TextPrimary}"/>
+            <Setter Property="Background" Value="{StaticResource C.PageBg}"/>
+        </Style>
+
+        <Style Selector="TextBlock.h1">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Foreground" Value="{StaticResource C.TextPrimary}"/>
+        </Style>
+        <Style Selector="TextBlock.h2">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Foreground" Value="{StaticResource C.TextPrimary}"/>
+        </Style>
+        <Style Selector="TextBlock.colHeader">
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="FontWeight" Value="Medium"/>
+            <Setter Property="Foreground" Value="{StaticResource C.TextFaint}"/>
+        </Style>
+        <Style Selector="TextBlock.mono">
+            <Setter Property="FontFamily" Value="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace"/>
+        </Style>
+
+        <!-- ======== Каркас: шапка, карточки ======== -->
+        <Style Selector="Border.header">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource C.Border}"/>
+            <Setter Property="BorderThickness" Value="0,0,0,1"/>
+            <Setter Property="Height" Value="70"/>
+            <Setter Property="Padding" Value="20,0"/>
+        </Style>
+        <Style Selector="Border.card">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource C.Border}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="12"/>
+            <Setter Property="BoxShadow" Value="0 1 4 0 #0F000000"/>
+        </Style>
+        <Style Selector="Border.sidebar">
+            <Setter Property="Background" Value="{StaticResource C.Sidebar}"/>
+        </Style>
+
+        <!-- ======== Кнопки ========
+             ВАЖНО: у Fluent-темы Avalonia VerticalContentAlignment кнопки по умолчанию
+             Stretch — текст в кнопке с MinHeight прижимается К ВЕРХУ. Поэтому во всех
+             стилях ниже выравнивание задаётся явно (Center). -->
+        <Style Selector="Button.primary">
+            <Setter Property="Background" Value="{StaticResource C.Primary}"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="MinHeight" Value="34"/>
+            <Setter Property="Padding" Value="16,0"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Transitions">
+                <Transitions>
+                    <BrushTransition Property="Background" Duration="0:0:0.12"/>
+                </Transitions>
+            </Setter>
+        </Style>
+        <Style Selector="Button.primary:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{StaticResource C.PrimaryHover}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource C.PrimaryHover}"/>
+        </Style>
+        <Style Selector="Button.primary:pressed /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{StaticResource C.PrimaryPressed}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource C.PrimaryPressed}"/>
+        </Style>
+
+        <Style Selector="Button.secondary">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="Foreground" Value="{StaticResource C.TextPrimary}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource C.Border}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="MinHeight" Value="34"/>
+            <Setter Property="Padding" Value="16,0"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="FontWeight" Value="Medium"/>
+            <Setter Property="Transitions">
+                <Transitions>
+                    <BrushTransition Property="Background" Duration="0:0:0.12"/>
+                </Transitions>
+            </Setter>
+        </Style>
+        <Style Selector="Button.secondary:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{StaticResource C.Zebra}"/>
+            <Setter Property="BorderBrush" Value="#D1D5DB"/>
+        </Style>
+
+        <Style Selector="Button.danger">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="Foreground" Value="{StaticResource C.Danger}"/>
+            <Setter Property="BorderBrush" Value="#FCA5A5"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="MinHeight" Value="34"/>
+            <Setter Property="Padding" Value="16,0"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="FontWeight" Value="Medium"/>
+            <Setter Property="Transitions">
+                <Transitions>
+                    <BrushTransition Property="Background" Duration="0:0:0.12"/>
+                </Transitions>
+            </Setter>
+        </Style>
+        <Style Selector="Button.danger:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{StaticResource C.DangerBg}"/>
+            <Setter Property="BorderBrush" Value="#F87171"/>
+        </Style>
+
+        <Style Selector="Button.iconBtn">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource C.Border}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="10"/>
+            <Setter Property="Width" Value="40"/>
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="Padding" Value="0"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+        <Style Selector="Button.iconBtn:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{StaticResource C.Zebra}"/>
+        </Style>
+
+        <Style Selector="Button.zoomBtn">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource C.Border}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="Width" Value="36"/>
+            <Setter Property="Height" Value="36"/>
+            <Setter Property="Padding" Value="0"/>
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Foreground" Value="{StaticResource C.TextSecondary}"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+        <Style Selector="Button.zoomBtn:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{StaticResource C.Zebra}"/>
+        </Style>
+
+        <!-- ======== Линейные иконки ======== -->
+        <Style Selector="Path.lineIcon">
+            <Setter Property="Stroke" Value="{StaticResource C.TextFaint}"/>
+            <Setter Property="StrokeThickness" Value="1.7"/>
+            <Setter Property="Fill" Value="Transparent"/>
+            <Setter Property="StrokeLineCap" Value="Round"/>
+            <Setter Property="StrokeJoin" Value="Round"/>
+        </Style>
+
+        <!-- ======== Боковое меню ========
+             Шаблон ListBoxItem свой, но наследует стили Fluent-темы. Внутренний
+             ContentPresenter сознательно назван НЕ «PART_ContentPresenter»:
+             Fluent-тема красит элемент с этим именем в системный синий
+             (#83BCEE) при выделении/наведении — вокруг текста возникала
+             «лишняя рамка» поверх нашей подсветки строки. -->
+        <Style Selector="ListBox.sidebar">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="12,18,12,18"/>
+            <Setter Property="ItemContainerTheme">
+                <ControlTheme TargetType="ListBoxItem" BasedOn="{StaticResource {x:Type ListBoxItem}}">
+                    <Setter Property="MinHeight" Value="38"/>
+                    <Setter Property="CornerRadius" Value="8"/>
+                    <Setter Property="Padding" Value="12,0"/>
+                    <Setter Property="Margin" Value="0,0,0,6"/>
+                    <Setter Property="Foreground" Value="{StaticResource C.SidebarText}"/>
+                    <Setter Property="Template">
+                        <ControlTemplate>
+                            <Border Name="PART_Border"
+                                    Background="{TemplateBinding Background}"
+                                    CornerRadius="{TemplateBinding CornerRadius}"
+                                    Padding="{TemplateBinding Padding}">
+                                <ContentPresenter x:Name="PART_ItemPresenter"
+                                                  ContentTemplate="{TemplateBinding ContentTemplate}"
+                                                  Content="{TemplateBinding Content}"
+                                                  VerticalAlignment="Center"
+                                                  HorizontalAlignment="Stretch"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Setter>
+                    <Style Selector="^:pointerover /template/ Border#PART_Border">
+                        <Setter Property="Background" Value="{StaticResource C.SidebarHover}"/>
+                    </Style>
+                    <Style Selector="^:selected /template/ Border#PART_Border">
+                        <Setter Property="Background" Value="{StaticResource C.SidebarActive}"/>
+                    </Style>
+                </ControlTheme>
+            </Setter>
+        </Style>
+        <Style Selector="ListBoxItem:selected TextBlock">
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Foreground" Value="White"/>
+        </Style>
+        <Style Selector="ListBox.sidebar ListBoxItem TextBlock">
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Foreground" Value="{StaticResource C.SidebarText}"/>
+        </Style>
+        <Style Selector="ListBox.sidebar ListBoxItem:selected TextBlock">
+            <Setter Property="Foreground" Value="White"/>
+        </Style>
+        <Style Selector="ListBox.sidebar Path.sideIcon">
+            <Setter Property="Stroke" Value="{StaticResource C.SidebarText}"/>
+            <Setter Property="StrokeThickness" Value="1.7"/>
+            <Setter Property="Fill" Value="Transparent"/>
+            <Setter Property="StrokeLineCap" Value="Round"/>
+            <Setter Property="StrokeJoin" Value="Round"/>
+        </Style>
+        <Style Selector="ListBox.sidebar ListBoxItem:selected Path.sideIcon">
+            <Setter Property="Stroke" Value="White"/>
+        </Style>
+
+        <!-- ======== Пилюли-переключатели ======== -->
+        <Style Selector="ListBox.pillSwitch">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource C.Border}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="16"/>
+            <Setter Property="Padding" Value="4"/>
+            <Setter Property="ItemsPanel">
+                <ItemsPanelTemplate>
+                    <StackPanel Orientation="Horizontal"/>
+                </ItemsPanelTemplate>
+            </Setter>
+            <Setter Property="ItemContainerTheme">
+                <ControlTheme TargetType="ListBoxItem" BasedOn="{StaticResource {x:Type ListBoxItem}}">
+                    <Setter Property="MinHeight" Value="28"/>
+                    <Setter Property="CornerRadius" Value="12"/>
+                    <Setter Property="Padding" Value="14,0"/>
+                    <Setter Property="FontSize" Value="12"/>
+                    <Setter Property="Foreground" Value="{StaticResource C.TextSecondary}"/>
+                    <Setter Property="Template">
+                        <ControlTemplate>
+                            <Border Name="PART_Border"
+                                    Background="{TemplateBinding Background}"
+                                    CornerRadius="{TemplateBinding CornerRadius}"
+                                    Padding="{TemplateBinding Padding}">
+                                <ContentPresenter x:Name="PART_ItemPresenter"
+                                                  ContentTemplate="{TemplateBinding ContentTemplate}"
+                                                  Content="{TemplateBinding Content}"
+                                                  VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Setter>
+                    <Style Selector="^:pointerover /template/ Border#PART_Border">
+                        <Setter Property="Background" Value="{StaticResource C.Zebra}"/>
+                    </Style>
+                    <Style Selector="^:selected /template/ Border#PART_Border">
+                        <Setter Property="Background" Value="{StaticResource C.BadgeBlueBg}"/>
+                    </Style>
+                </ControlTheme>
+            </Setter>
+        </Style>
+        <Style Selector="ListBox.pillSwitch ListBoxItem:selected TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource C.BadgeBlueFg}"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+        </Style>
+
+        <!-- ======== Поля ввода ======== -->
+        <Style Selector="TextBox.field">
+            <Setter Property="MinHeight" Value="36"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource C.Border}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Padding" Value="10,6"/>
+            <Setter Property="FontSize" Value="13"/>
+        </Style>
+        <Style Selector="TextBox.field:focus">
+            <Setter Property="BorderBrush" Value="{StaticResource C.Primary}"/>
+        </Style>
+
+        <Style Selector="TextBox.searchBox">
+            <Setter Property="MinHeight" Value="36"/>
+            <Setter Property="CornerRadius" Value="10"/>
+            <Setter Property="Background" Value="#F3F4F6"/>
+            <Setter Property="BorderBrush" Value="{StaticResource C.Border}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+        <Style Selector="TextBox.searchBox:focus">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource C.Primary}"/>
+        </Style>
+
+        <Style Selector="ComboBox.fieldCombo">
+            <Setter Property="MinHeight" Value="36"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource C.Border}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+        </Style>
+
+        <Style Selector="TextBlock.fieldLabel">
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="FontWeight" Value="Medium"/>
+            <Setter Property="Foreground" Value="{StaticResource C.TextSecondary}"/>
+            <Setter Property="LetterSpacing" Value="0.6"/>
+        </Style>
+        <Style Selector="TextBlock.fieldHint">
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="Foreground" Value="{StaticResource C.TextFaint}"/>
+        </Style>
+        <Style Selector="TextBlock.fieldError">
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="Foreground" Value="#EF4444"/>
+        </Style>
+
+        <!-- ======== Строки таблиц ======== -->
+        <Style Selector="Border.table-row">
+            <Setter Property="MinHeight" Value="40"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Transitions">
+                <Transitions>
+                    <BrushTransition Property="Background" Duration="0:0:0.1"/>
+                </Transitions>
+            </Setter>
+        </Style>
+        <Style Selector="Border.table-row.alt">
+            <Setter Property="Background" Value="{StaticResource C.Zebra}"/>
+        </Style>
+        <Style Selector="Border.table-row:pointerover">
+            <Setter Property="Background" Value="{StaticResource C.RowHover}"/>
+        </Style>
+        <Style Selector="Border.table-row.selected">
+            <Setter Property="Background" Value="{StaticResource C.RowSelected}"/>
+        </Style>
+        <Style Selector="Border.table-row TextBlock">
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Foreground" Value="#374151"/>
+            <Setter Property="TextTrimming" Value="CharacterEllipsis"/>
+        </Style>
+
+        <!-- ======== Бейджи ======== -->
+        <Style Selector="Border.badge">
+            <Setter Property="Background" Value="{StaticResource C.BadgeGrayBg}"/>
+            <Setter Property="CornerRadius" Value="999"/>
+            <Setter Property="Padding" Value="9,3"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+        </Style>
+        <Style Selector="Border.badge TextBlock">
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="Foreground" Value="{StaticResource C.BadgeGrayFg}"/>
+        </Style>
+        <Style Selector="Border.badge Ellipse">
+            <Setter Property="Width" Value="6"/>
+            <Setter Property="Height" Value="6"/>
+            <Setter Property="Fill" Value="{StaticResource C.BadgeGrayFg}"/>
+        </Style>
+
+        <Style Selector="Border.badge.green">
+            <Setter Property="Background" Value="{StaticResource C.BadgeGreenBg}"/>
+        </Style>
+        <Style Selector="Border.badge.green TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource C.BadgeGreenFg}"/>
+        </Style>
+        <Style Selector="Border.badge.green Ellipse">
+            <Setter Property="Fill" Value="{StaticResource C.BadgeGreenFg}"/>
+        </Style>
+
+        <Style Selector="Border.badge.amber">
+            <Setter Property="Background" Value="{StaticResource C.BadgeAmberBg}"/>
+        </Style>
+        <Style Selector="Border.badge.amber TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource C.BadgeAmberFg}"/>
+        </Style>
+        <Style Selector="Border.badge.amber Ellipse">
+            <Setter Property="Fill" Value="{StaticResource C.BadgeAmberFg}"/>
+        </Style>
+
+        <Style Selector="Border.badge.red">
+            <Setter Property="Background" Value="{StaticResource C.BadgeRedBg}"/>
+        </Style>
+        <Style Selector="Border.badge.red TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource C.BadgeRedFg}"/>
+        </Style>
+        <Style Selector="Border.badge.red Ellipse">
+            <Setter Property="Fill" Value="{StaticResource C.BadgeRedFg}"/>
+        </Style>
+
+        <Style Selector="Border.badge.blue">
+            <Setter Property="Background" Value="{StaticResource C.BadgeBlueBg}"/>
+        </Style>
+        <Style Selector="Border.badge.blue TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource C.BadgeBlueFg}"/>
+        </Style>
+        <Style Selector="Border.badge.blue Ellipse">
+            <Setter Property="Fill" Value="{StaticResource C.BadgeBlueFg}"/>
+        </Style>
+    </Application.Styles>
+</Application>

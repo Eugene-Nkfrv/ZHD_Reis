@@ -1,0 +1,97 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="ZhdReis.Views.ErrorLogWindow"
+        Title="Журнал ошибок — ЖДРейс"
+        Width="720" Height="480" MinWidth="520" MinHeight="320"
+        WindowStartupLocation="CenterOwner"
+        Background="{StaticResource C.PageBg}"
+        FontSize="13">
+
+    <Window.Styles>
+        <Style Selector="TextBlock.errTime">
+            <Setter Property="FontSize" Value="11"/>
+            <Setter Property="FontFamily" Value="'JetBrains Mono', 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace"/>
+            <Setter Property="Foreground" Value="#9CA3AF"/>
+            <Setter Property="VerticalAlignment" Value="Top"/>
+        </Style>
+        <Style Selector="Border.errCard">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="{StaticResource C.Border}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="Padding" Value="12,9"/>
+            <Setter Property="Margin" Value="0,0,0,8"/>
+        </Style>
+        <Style Selector="TextBlock.sevError">
+            <Setter Property="FontSize" Value="10.5"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Foreground" Value="#DC2626"/>
+        </Style>
+        <Style Selector="TextBlock.sevInfo">
+            <Setter Property="FontSize" Value="10.5"/>
+            <Setter Property="Foreground" Value="#9CA3AF"/>
+        </Style>
+    </Window.Styles>
+
+    <Grid RowDefinitions="Auto,*,Auto" Margin="20,16,20,16">
+
+        <Grid Grid.Row="0" ColumnDefinitions="*,Auto,Auto,Auto" Margin="0,0,0,12">
+            <StackPanel Grid.Column="0">
+                <TextBlock Text="Журнал ошибок" FontSize="16" FontWeight="SemiBold" Foreground="#1F2937"/>
+                <TextBlock Text="Сюда попадают все сбои приложения: сервер, БД, интерфейс. Копия — в файле errors.log."
+                           FontSize="11" Foreground="#6B7280" Margin="0,2,0,0" TextWrapping="Wrap" MaxWidth="330"/>
+            </StackPanel>
+            <Button Grid.Column="1" Classes="secondary" Content="Копировать всё"
+                    Command="{Binding CopyAllCommand}" Margin="0,0,10,0"/>
+            <Button Grid.Column="2" Classes="danger" Content="Очистить"
+                    Command="{Binding ClearCommand}" Margin="0,0,10,0"/>
+            <Button Grid.Column="3" Classes="primary" Content="Закрыть"
+                    Command="{Binding CloseCommand}"/>
+        </Grid>
+
+        <!-- Пустое состояние: ошибок нет — это хорошо -->
+        <StackPanel Grid.Row="1" IsVisible="{Binding IsEmpty}"
+                    HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="6">
+            <TextBlock Text="Ошибок нет" FontSize="14" Foreground="#6B7280"/>
+            <TextBlock Text="Если что-то сломается, сообщение появится в этом окне"
+                       FontSize="11.5" Foreground="#9CA3AF"/>
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="1" IsVisible="{Binding !IsEmpty}">
+            <StackPanel>
+                <ItemsControl ItemsSource="{Binding Entries}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Classes="errCard">
+                                <Grid ColumnDefinitions="70,*,Auto">
+                                    <TextBlock Grid.Column="0" Classes="errTime"
+                                               Text="{Binding TimeText}"/>
+                                    <StackPanel Grid.Column="1" Spacing="3">
+                                        <StackPanel Orientation="Horizontal" Spacing="8">
+                                            <TextBlock Classes="sevError" Text="ОШИБКА"
+                                                       IsVisible="{Binding IsError}"/>
+                                            <TextBlock Classes="sevInfo" Text="фон"
+                                                       IsVisible="{Binding !IsError}"/>
+                                            <TextBlock Text="{Binding Headline}" FontWeight="Medium"
+                                                       Foreground="#1F2937" TextWrapping="Wrap"/>
+                                        </StackPanel>
+                                        <TextBlock Text="{Binding Message}" FontSize="12"
+                                                   Foreground="#6B7280" TextWrapping="Wrap"/>
+                                    </StackPanel>
+                                    <TextBlock Grid.Column="2" Classes="fieldHint"
+                                               Text="{Binding Context}" Margin="12,0,0,0"
+                                               VerticalAlignment="Top"/>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+        </ScrollViewer>
+
+        <Border Grid.Row="2" Background="#F9FAFB" BorderBrush="#E5E7EB" BorderThickness="0,1,0,0"
+                Padding="0,8,0,0" Margin="0,10,0,0">
+            <TextBlock Text="{Binding Summary}" FontSize="11" Foreground="#9CA3AF"/>
+        </Border>
+    </Grid>
+</Window>

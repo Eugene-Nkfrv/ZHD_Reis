@@ -1,0 +1,56 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="ZhdReis.Views.LoginWindow"
+        Title="ЖДРейс — вход"
+        Width="460" Height="520" MinWidth="420" MinHeight="480"
+        WindowStartupLocation="CenterScreen"
+        CanResize="False"
+        Background="{StaticResource C.PageBg}">
+
+    <!-- Вся форма (поля, ошибка, кнопка) — один вертикально центрированный
+         StackPanel. Раньше сетка «*,Auto,*» прижала содержимое в строку
+         высотой 240px: форма не помещалась, и кнопка «Войти» перекрывала
+         подпись «ПАРОЛЬ», визуально вставая МЕЖДУ логином и паролем. -->
+    <StackPanel VerticalAlignment="Center" Spacing="16" Margin="40,0">
+
+        <!-- Логотип -->
+        <Panel Width="64" Height="64" HorizontalAlignment="Center" Margin="0,0,0,4">
+            <Border Width="34" Height="34" Background="#2563EB" CornerRadius="5"
+                    HorizontalAlignment="Left" VerticalAlignment="Bottom">
+                <Border.RenderTransform>
+                    <RotateTransform Angle="45"/>
+                </Border.RenderTransform>
+            </Border>
+            <Border Width="24" Height="24" Background="#93C5FD" CornerRadius="4"
+                    HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,0,2,2" Opacity="0.95">
+                <Border.RenderTransform>
+                    <RotateTransform Angle="45"/>
+                </Border.RenderTransform>
+            </Border>
+        </Panel>
+        <TextBlock Text="ЖДРейс" FontSize="24" FontWeight="Bold" Foreground="#1F2937"
+                   HorizontalAlignment="Center"/>
+        <TextBlock Text="АИС планирования железнодорожных перевозок"
+                   FontSize="12" Foreground="#6B7280" HorizontalAlignment="Center"
+                   TextAlignment="Center" TextWrapping="Wrap" Margin="0,0,0,10"/>
+
+        <!-- Форма -->
+        <TextBlock Classes="fieldLabel" Text="ЛОГИН"/>
+        <TextBox Classes="field" Watermark="например, planner"
+                 Text="{Binding Login}"/>
+        <TextBlock Classes="fieldLabel" Text="ПАРОЛЬ" Margin="0,6,0,0"/>
+        <TextBox Classes="field" Watermark="пароль"
+                 PasswordChar="●"
+                 Text="{Binding Password}"/>
+
+        <!-- Ошибка входа -->
+        <TextBlock Text="{Binding Error}" FontSize="12" Foreground="#DC2626"
+                   TextWrapping="Wrap"
+                   IsVisible="{Binding Error, Converter={StaticResource ToBool}}"/>
+
+        <Button Classes="primary" FontSize="14" MinHeight="40"
+                Content="{Binding IsBusy, Converter={StaticResource BusyText}}"
+                Command="{Binding LoginCommand}"
+                HorizontalAlignment="Stretch" Margin="0,8,0,0"/>
+    </StackPanel>
+</Window>

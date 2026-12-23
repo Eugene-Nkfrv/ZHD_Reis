@@ -1,0 +1,142 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:ZhdReis.ViewModels"
+        x:Class="ZhdReis.Views.RecordWindow"
+        Title="{Binding WindowTitle}"
+        Width="560" MinWidth="440" MinHeight="300" SizeToContent="Height" MaxHeight="720"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False"
+        CanResize="True" FontSize="13">
+
+    <Window.Styles>
+        <Style Selector="TextBox.field[AcceptsReturn=True]">
+            <Setter Property="MinHeight" Value="84"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+            <Setter Property="VerticalContentAlignment" Value="Top"/>
+        </Style>
+        <!-- Комбо и текстовые поля занимают всю ширину окна записи -->
+        <Style Selector="ComboBox.fieldCombo">
+            <Setter Property="HorizontalAlignment" Value="Stretch"/>
+        </Style>
+    </Window.Styles>
+
+    <Window.DataTemplates>
+        <!-- Пароль: маскированный ввод. Шаблон пароля идёт РАНЬШЕ текстового —
+             иначе поля пароля (подкласс текстового редактора) ловят чужой шаблон. -->
+        <DataTemplate DataType="vm:PasswordFieldEditorViewModel">
+            <StackPanel Spacing="6" Margin="0,0,0,16">
+                <TextBlock Classes="fieldLabel" Text="{Binding Label}"/>
+                <TextBox Classes="field" Text="{Binding Value}" Watermark="{Binding Hint}"
+                         IsEnabled="{Binding !IsViewMode}"
+                         PasswordChar="●" MaxLength="64"/>
+                <TextBlock Classes="fieldError" Text="{Binding Error}"
+                           IsVisible="{Binding Error, Converter={StaticResource ToBool}}"/>
+            </StackPanel>
+        </DataTemplate>
+
+        <!-- Текстовое поле / многострочное -->
+        <DataTemplate DataType="vm:TextFieldEditorViewModel">
+            <StackPanel Spacing="6" Margin="0,0,0,16">
+                <TextBlock Classes="fieldLabel" Text="{Binding Label}"/>
+                <TextBox Classes="field" Text="{Binding Value}" Watermark="{Binding Hint}"
+                         IsEnabled="{Binding !IsViewMode}"
+                         AcceptsReturn="{Binding IsMultiline}"
+                         MaxLength="{Binding MaxLength}"/>
+                <TextBlock Classes="fieldError" Text="{Binding Error}"
+                           IsVisible="{Binding Error, Converter={StaticResource ToBool}}"/>
+            </StackPanel>
+        </DataTemplate>
+
+        <!-- Числовое поле -->
+        <DataTemplate DataType="vm:NumberFieldEditorViewModel">
+            <StackPanel Spacing="6" Margin="0,0,0,16">
+                <TextBlock Classes="fieldLabel" Text="{Binding Label}"/>
+                <TextBox Classes="field" Text="{Binding Value}" Watermark="{Binding Hint}"
+                         IsEnabled="{Binding !IsViewMode}"/>
+                <TextBlock Classes="fieldError" Text="{Binding Error}"
+                           IsVisible="{Binding Error, Converter={StaticResource ToBool}}"/>
+            </StackPanel>
+        </DataTemplate>
+
+        <!-- Да / Нет -->
+        <DataTemplate DataType="vm:BoolFieldEditorViewModel">
+            <StackPanel Spacing="6" Margin="0,0,0,16">
+                <TextBlock Classes="fieldLabel" Text="{Binding Label}"/>
+                <ComboBox Classes="fieldCombo" ItemsSource="{Binding Options}"
+                          SelectedIndex="{Binding SelectedIndex}"
+                          IsEnabled="{Binding !IsViewMode}"/>
+            </StackPanel>
+        </DataTemplate>
+
+        <!-- Выпадающий список (FK). ItemTemplate обязателен: без него ComboBox
+             показывал «ComboItem { Key = 3, Display = №3 · Д-3 }» вместо текста. -->
+        <DataTemplate DataType="vm:ComboFieldEditorViewModel">
+            <StackPanel Spacing="6" Margin="0,0,0,16">
+                <TextBlock Classes="fieldLabel" Text="{Binding Label}"/>
+                <ComboBox Classes="fieldCombo" ItemsSource="{Binding Items}"
+                          SelectedItem="{Binding Selected}"
+                          IsEnabled="{Binding IsEnabled}"
+                          PlaceholderText="Выберите значение…">
+                    <ComboBox.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Display}" TextTrimming="CharacterEllipsis"/>
+                        </DataTemplate>
+                    </ComboBox.ItemTemplate>
+                </ComboBox>
+                <TextBlock Classes="fieldHint" Text="{Binding Hint}"
+                           IsVisible="{Binding Hint, Converter={StaticResource ToBool}}"
+                           IsEnabled="False"/>
+                <TextBlock Classes="fieldError" Text="{Binding Error}"
+                           IsVisible="{Binding Error, Converter={StaticResource ToBool}}"/>
+            </StackPanel>
+        </DataTemplate>
+
+        <!-- Дата и время -->
+        <DataTemplate DataType="vm:DateFieldEditorViewModel">
+            <StackPanel Spacing="6" Margin="0,0,0,16">
+                <TextBlock Classes="fieldLabel" Text="{Binding Label}"/>
+                <StackPanel Orientation="Horizontal" Spacing="10">
+                    <CalendarDatePicker SelectedDate="{Binding Date}"
+                                        IsEnabled="{Binding !IsViewMode}"
+                                        Width="180" HorizontalAlignment="Left"/>
+                    <TimePicker SelectedTime="{Binding Time}"
+                                IsEnabled="{Binding !IsViewMode}"
+                                Width="130" ClockIdentifier="24HourClock"/>
+                </StackPanel>
+                <TextBlock Classes="fieldError" Text="{Binding Error}"
+                           IsVisible="{Binding Error, Converter={StaticResource ToBool}}"/>
+            </StackPanel>
+        </DataTemplate>
+    </Window.DataTemplates>
+
+    <!-- Заголовок, баннер ошибки, поля и кнопки — в ОТДЕЛЬНЫХ строках сетки:
+         раньше баннер и заголовок лежали в одной ячейке и перекрывали друг друга. -->
+    <Grid RowDefinitions="Auto,Auto,*,Auto">
+        <!-- Заголовок окна -->
+        <StackPanel Grid.Row="0" Margin="24,18,24,0">
+            <TextBlock Text="{Binding WindowTitle}" FontSize="15" FontWeight="SemiBold"
+                       Foreground="#1F2937"/>
+            <Border Height="1" Background="#E5E7EB" Margin="0,12,0,0"/>
+        </StackPanel>
+
+        <!-- Баннер ошибки (текст от сервера/БД или о соединении) -->
+        <Border Grid.Row="1" Background="#FEE2E2" BorderBrush="#FCA5A5" BorderThickness="1"
+                CornerRadius="8" Padding="12,8" Margin="20,14,20,0"
+                IsVisible="{Binding ErrorBanner, Converter={StaticResource ToBool}}">
+            <TextBlock Text="{Binding ErrorBanner}" Foreground="#B91C1C" FontSize="12" TextWrapping="Wrap"/>
+        </Border>
+
+        <ScrollViewer Grid.Row="2" Margin="20,16,20,4">
+            <ItemsControl ItemsSource="{Binding Fields}"/>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Right"
+                    Spacing="10" Margin="20,10,20,18">
+            <Button Classes="secondary" Content="Отмена" Command="{Binding CancelCommand}"
+                    IsVisible="{Binding !IsViewMode}"/>
+            <Button Classes="primary" Content="{Binding SaveTitle}" Command="{Binding SaveCommand}"
+                    IsVisible="{Binding !IsViewMode}"/>
+            <Button Classes="secondary" Content="Закрыть" Command="{Binding CancelCommand}"
+                    IsVisible="{Binding IsViewMode}"/>
+        </StackPanel>
+    </Grid>
+</Window>

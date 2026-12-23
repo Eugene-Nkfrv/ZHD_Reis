@@ -1,0 +1,228 @@
+﻿2026-12-23 00:03:51 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 00:05:56 | Error | Удаление: Станция №6115 «Тверь» | Exception | ERROR: update or delete on table "stantion" violates RESTRICT setting of foreign key constraint "fk_depot_station" on table "depot"   Detail: Key (id)=(6115) is referenced from table "depot". ||| System.Exception: ERROR: update or delete on table "stantion" violates RESTRICT setting of foreign key constraint "fk_depot_station" on table "depot"
+  Detail: Key (id)=(6115) is referenced from table "depot".
+2026-12-23 00:06:07 | Error | Удаление: Станция №7012 «Бологое-Московское» | Exception | ERROR: update or delete on table "stantion" violates RESTRICT setting of foreign key constraint "fk_depot_station" on table "depot"   Detail: Key (id)=(7012) is referenced from table "depot". ||| System.Exception: ERROR: update or delete on table "stantion" violates RESTRICT setting of foreign key constraint "fk_depot_station" on table "depot"
+  Detail: Key (id)=(7012) is referenced from table "depot".
+2026-12-23 00:10:26 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 00:14:57 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 00:20:30 | Info | Окно входа | HttpRequestException | Connection refused (localhost:8080) ||| System.Net.Http.HttpRequestException: Connection refused (localhost:8080)
+ ---> System.Net.Sockets.SocketException (111): Connection refused
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at ZhdReis.Services.HttpApiClient.LoginAsync(String login, String password) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/Services/HttpApiClient.cs:line 70
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 57
+2026-12-23 00:20:47 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 00:24:26 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 00:24:32 | Error | Необработанное исключение фоновой задачи | AggregateException | A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable) ||| System.AggregateException: A Task's exception(s) were not observed either by Waiting on the Task or accessing its Exception property. As a result, the unobserved exception was rethrown by the finalizer thread. (org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable)
+ ---> Tmds.DBus.Protocol.DBusException: org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable
+   at Tmds.DBus.Protocol.DBusConnection.MyValueTaskSource`1.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at Tmds.DBus.Protocol.DBusConnection.CallMethodAsync(MessageBuffer message)
+   at Tmds.DBus.Protocol.Connection.CallMethodAsync(MessageBuffer message)
+   --- End of inner exception stack trace ---
+2026-12-23 00:28:13 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 01:09:00 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 01:10:28 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 01:15:28 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 10:23:37 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 10:25:10 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 10:26:32 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 10:28:00 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 10:28:42 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 10:38:09 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 10:40:36 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 10:41:00 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 10:44:06 | Info | Окно входа | HttpRequestException | Connection refused (localhost:8080) ||| System.Net.Http.HttpRequestException: Connection refused (localhost:8080)
+ ---> System.Net.Sockets.SocketException (111): Connection refused
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at ZhdReis.Services.HttpApiClient.LoginAsync(String login, String password) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/Services/HttpApiClient.cs:line 70
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 57
+2026-12-23 10:44:47 | Info | Окно входа | HttpRequestException | Connection refused (localhost:8080) ||| System.Net.Http.HttpRequestException: Connection refused (localhost:8080)
+ ---> System.Net.Sockets.SocketException (111): Connection refused
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at ZhdReis.Services.HttpApiClient.LoginAsync(String login, String password) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/Services/HttpApiClient.cs:line 70
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 57
+2026-12-23 10:44:57 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 10:46:34 | Error | Удаление: Локомотивная бригада №3 | Exception | ERROR: update or delete on table "locomotive_crew" violates RESTRICT setting of foreign key constraint "fk_comp_locomotive_crew" on table "train_composition"   Detail: Key (id)=(3) is referenced from table "train_composition". ||| System.Exception: ERROR: update or delete on table "locomotive_crew" violates RESTRICT setting of foreign key constraint "fk_comp_locomotive_crew" on table "train_composition"
+  Detail: Key (id)=(3) is referenced from table "train_composition".
+2026-12-23 10:50:44 | Info | Окно входа | HttpRequestException | Connection refused (localhost:8080) ||| System.Net.Http.HttpRequestException: Connection refused (localhost:8080)
+ ---> System.Net.Sockets.SocketException (111): Connection refused
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at ZhdReis.Services.HttpApiClient.LoginAsync(String login, String password) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/Services/HttpApiClient.cs:line 70
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 57
+2026-12-23 10:50:55 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 10:51:47 | Error | Удаление: Депо №3 «Д-3» | Exception | ERROR: update or delete on table "depot" violates RESTRICT setting of foreign key constraint "fk_crew_depot" on table "locomotive_crew"   Detail: Key (id)=(3) is referenced from table "locomotive_crew". ||| System.Exception: ERROR: update or delete on table "depot" violates RESTRICT setting of foreign key constraint "fk_crew_depot" on table "locomotive_crew"
+  Detail: Key (id)=(3) is referenced from table "locomotive_crew".
+2026-12-23 10:54:40 | Info | Окно входа | HttpRequestException | Connection refused (localhost:8080) ||| System.Net.Http.HttpRequestException: Connection refused (localhost:8080)
+ ---> System.Net.Sockets.SocketException (111): Connection refused
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at ZhdReis.Services.HttpApiClient.LoginAsync(String login, String password) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/Services/HttpApiClient.cs:line 70
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 57
+2026-12-23 10:56:21 | Info | Окно входа | HttpRequestException | Connection refused (localhost:8080) ||| System.Net.Http.HttpRequestException: Connection refused (localhost:8080)
+ ---> System.Net.Sockets.SocketException (111): Connection refused
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+   at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at ZhdReis.Services.HttpApiClient.LoginAsync(String login, String password) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/Services/HttpApiClient.cs:line 70
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 57
+2026-12-23 10:56:30 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 10:58:57 | Error | Удаление: Депо №4 «Д-4» | Exception | ERROR: update or delete on table "depot" violates RESTRICT setting of foreign key constraint "fk_crew_depot" on table "locomotive_crew"   Detail: Key (id)=(4) is referenced from table "locomotive_crew". ||| System.Exception: ERROR: update or delete on table "depot" violates RESTRICT setting of foreign key constraint "fk_crew_depot" on table "locomotive_crew"
+  Detail: Key (id)=(4) is referenced from table "locomotive_crew".
+2026-12-23 11:00:59 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58
+2026-12-23 12:27:44 | Info | Окно входа | InvalidOperationException | Collection was modified; enumeration operation may not execute. ||| System.InvalidOperationException: Collection was modified; enumeration operation may not execute.
+   at System.Collections.Generic.List`1.Enumerator.MoveNext()
+   at Avalonia.Collections.AvaloniaList`1.Enumerator.MoveNext()
+   at ZhdReis.App.OnLoggedIn(LoginResult user) in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/App.axaml.cs:line 87
+   at ZhdReis.ViewModels.LoginViewModel.LoginAsync() in /home/eugene/Documents/course/end fixed/ZhdReis/ZhdReis/ViewModels/LoginViewModel.cs:line 58

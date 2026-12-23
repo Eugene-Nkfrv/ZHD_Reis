@@ -1,0 +1,99 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:models="clr-namespace:ZhdReis.Models"
+        x:Class="ZhdReis.Views.MainWindow"
+        Title="ЖДРейс — АИС планирования перевозок"
+        Width="1245" Height="778" MinWidth="1024" MinHeight="640"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid RowDefinitions="Auto,*">
+
+        <!-- ======================= Шапка ======================= -->
+        <Border Grid.Row="0" Classes="header">
+            <Grid ColumnDefinitions="Auto,*,Auto,Auto,Auto">
+                <!-- Логотип -->
+                <Panel Grid.Column="0" Width="40" Height="40" HorizontalAlignment="Left">
+                    <Border Width="20" Height="20" Background="#2563EB" CornerRadius="3"
+                            HorizontalAlignment="Left" VerticalAlignment="Bottom">
+                        <Border.RenderTransform>
+                            <RotateTransform Angle="45"/>
+                        </Border.RenderTransform>
+                    </Border>
+                    <Border Width="14" Height="14" Background="#93C5FD" CornerRadius="2"
+                            HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,0,1,1" Opacity="0.95">
+                        <Border.RenderTransform>
+                            <RotateTransform Angle="45"/>
+                        </Border.RenderTransform>
+                    </Border>
+                </Panel>
+                <StackPanel Grid.Column="0" Margin="52,0,0,0" VerticalAlignment="Center" IsHitTestVisible="False">
+                    <TextBlock Text="ЖДРейс" FontSize="16" FontWeight="SemiBold" Foreground="#1F2937"/>
+                    <TextBlock Text="АИС планирования перевозок" FontSize="10.5" Foreground="#6B7280" Margin="0,1,0,0"/>
+                </StackPanel>
+
+                <!-- Журнал ошибок: значок показывает число непросмотренных ошибок,
+                     клик открывает единое окно всех ошибок приложения -->
+                <Button Grid.Column="2" Classes="iconBtn" Command="{Binding ShowErrorLogCommand}"
+                        ToolTip.Tip="Журнал ошибок">
+                    <Panel>
+                        <Path Classes="lineIcon" Data="{x:Static models:Icons.Bell}" Width="17" Height="17"/>
+                        <Border Width="15" Height="15" CornerRadius="8" Background="#EF4444"
+                                HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,-5,-5,0"
+                                IsVisible="{Binding ErrorBadgeVisible}">
+                            <TextBlock Text="{Binding ErrorBadgeCount}" FontSize="9" FontWeight="SemiBold" Foreground="White"
+                                       HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </Panel>
+                </Button>
+
+                <!-- Профиль: данные вошедшего пользователя (логин + роль из БД) -->
+                <Border Grid.Column="3" Classes="profileChip" Margin="14,0,0,0">
+                    <StackPanel Orientation="Horizontal" Spacing="10">
+                        <Border Width="28" Height="28" CornerRadius="14" Background="#1D4ED8">
+                            <TextBlock Text="{Binding ProfileInitials}" FontSize="11" FontWeight="Bold" Foreground="White"
+                                       HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <StackPanel VerticalAlignment="Center">
+                            <TextBlock Text="{Binding ProfileName}" FontSize="13" FontWeight="Medium" Foreground="#1F2937"/>
+                            <TextBlock Text="{Binding ProfileRole}" FontSize="11" Foreground="#6B7280" Margin="0,1,0,0"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Border>
+
+        <!-- ======================= Сайдбар + контент ======================= -->
+        <Grid Grid.Row="1" ColumnDefinitions="215,*">
+            <Border Grid.Column="0" Classes="sidebar">
+                <ListBox Classes="sidebar" ItemsSource="{Binding NavItems}"
+                         SelectedIndex="{Binding SelectedNavIndex}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" Spacing="10">
+                                <Path Classes="sideIcon" Data="{Binding IconPath}"
+                                      Width="17" Height="17" Stretch="Uniform"/>
+                                <TextBlock Text="{Binding Title}"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </Border>
+
+            <TransitioningContentControl Grid.Column="1" Content="{Binding CurrentPage}">
+                <TransitioningContentControl.PageTransition>
+                    <PageSlide Duration="0:0:0.26"/>
+                </TransitioningContentControl.PageTransition>
+            </TransitioningContentControl>
+        </Grid>
+    </Grid>
+
+    <Window.Styles>
+        <Style Selector="Border.profileChip">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="#E5E7EB"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="10"/>
+            <Setter Property="Padding" Value="8,7,12,7"/>
+        </Style>
+    </Window.Styles>
+</Window>
